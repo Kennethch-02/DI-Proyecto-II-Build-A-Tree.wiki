@@ -1,1 +1,1 @@
->>
+Diagrama de clases en formato JPEG o PNG
