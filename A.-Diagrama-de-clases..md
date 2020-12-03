@@ -1,1 +1,1 @@
-Diagrama de clases en formato JPEG o PNG
+![](https://github.com/AlonsoCh25/Proyecto-II-Build-A-Tree/blob/master/Diagrama%20de%20Clases%20Build%20A%20Tree.png)
