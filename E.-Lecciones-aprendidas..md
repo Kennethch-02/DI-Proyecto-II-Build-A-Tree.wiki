@@ -14,5 +14,7 @@ Este error fue uno de los más constantes, sin embargo se aprendió a través de
 Antes de descubrir la opción de UnityCollaborator se intentó realizar el trabajo a partir de diferentes branch en guthub y luego realizar el merge correspondiente para unir el trabajo, sin embargo todo el trabajo realizado se cayó al realizar el merge y se debió descartar esa idea, para solucionarlo se investigaron formas de trabajar y así se descubrió la herramienta de UnityCollaborator
 
 * Unity collaborator
-Esta es más que todo una recomendación ya que solucionó confictos de choques de archivos y agilizó el trabajo del equipo grandemente
+Esta es más que todo una recomendación ya que solucionó conflictos de choques de archivos y agilizó el trabajo del equipo.
+
 * profundizar el uso correcto de Unity
+Surgieron errores con el uso de unity ya que al realizar investigaciones en internet las actualizaciones no eran las mas recientes y surgían choques de algunos comandos y había que realiza una investigación más exhaustiva sobre como solucionar los conflictos a partir de la actualización correspondiente a la utilizada para dicho trabajo. 
