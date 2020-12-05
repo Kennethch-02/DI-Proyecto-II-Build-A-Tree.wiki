@@ -3,6 +3,28 @@ sugerencia de cómo gestionarlos en el futuro
 # Optimización del servidor.
 * Thread dentro de un while
 A pesar de sonar un tanto irónico, surgió un error gracias a esto, se puso un  hilo dentro de un ciclo y gracias a ello al generar un random lo generaba varias veces cuando su finalidad era generarlo una vez por ejecución, esto evidentemente se solucionó tras unos cuantos tropiezos detectar el error y sacar el hilo del ciclo.
+* Implementación correcta
+
+`Thread event_s = new Thread(this::Eventos_Secundarios);`
+
+`event_s.start();`
+
+`while (isServerActive()){`
+
+`...`
+
+`}`
+
+* Implementación incorrecta
+
+
+`event_s.start();`
+
+`while (isServerActive()){`
+
+`Thread event_s = new Thread(this::Eventos_Secundarios);`
+
+`}`
 
 # Manejo de elementos dinámicos.
 * Hacer uso de prefabs cuando se requiera cualidades de un objeto en tiempo real.
