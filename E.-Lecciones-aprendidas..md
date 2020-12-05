@@ -42,9 +42,9 @@ Este error fue uno de los más constantes, sin embargo se aprendió a través de
 * Evitar utilizar merge(github) para sincronizar los datos
 Antes de descubrir la opción de UnityCollaborator se intentó realizar el trabajo a partir de diferentes branch en guthub y luego realizar el merge correspondiente para unir el trabajo, sin embargo todo el trabajo realizado se cayó al realizar el merge y se debió descartar esa idea, para solucionarlo se investigaron formas de trabajar y así se descubrió la herramienta de UnityCollaborator que solucionó conflictos de choques de archivos y agilizó el trabajo del equipo.
 
-*Pequeña representación de Unity Collaborate
+* Presentación inicial de Unity Collaborate
 
-
+![](https://github.com/AlonsoCh25/Proyecto-II-Build-A-Tree/blob/master/Unity%20Collaborate.png)
 
 
 # Investigación sobre las herramientas utilizadas
