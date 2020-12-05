@@ -33,6 +33,8 @@ Este error surgió de la imposibilidad de modificar los objetos de la interfaz, 
 * Ejemplo de uso de prefabs
 
 
+![](https://github.com/AlonsoCh25/Proyecto-II-Build-A-Tree/blob/master/Uso%20sin%20prefabs.png)
+
 # Uso de versiones
 * Salvar los cambios realizados para evitar conflictos.
 Este error fue uno de los más constantes, sin embargo se aprendió a través de la perdida ya que se realizaban sincronizados o descargas desde github sin tener un respaldo anterior y por esta razón se perdieron horas de trabajo sin oportunidad de recuperarlas, sin embargo este problema se ocasiona por falta de observación y se soluciona manteniendo un cuidado de los archivos suficientemente atento.
