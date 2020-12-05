@@ -1,0 +1,1 @@
+[Diagrama de Arquitectura](https://github.com/AlonsoCh25/Proyecto-II-Build-A-Tree/blob/master/Diagrama%20de%20arquitectura.png)
