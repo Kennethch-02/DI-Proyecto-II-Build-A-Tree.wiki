@@ -28,6 +28,10 @@ A pesar de sonar un tanto irónico, surgió un error gracias a esto, se puso un 
 
 # Manejo de elementos dinámicos.
 * Hacer uso de prefabs cuando se requiera cualidades de un objeto en tiempo real.
+Este error surgió de la imposibilidad de modificar los objetos de la interfaz, lo cual es necesario par una correcta interacción con el usuario. El error se solucionó con la con la investigación e implementación de los prefabs, los cuales permiten crear, configurar y almacenar un GameObject completo con todos sus componentes, valores de propiedad y elementos secundarios.
+
+* Ejemplo de uso de prefabs
+
 
 # Uso de versiones
 * Salvar los cambios realizados para evitar conflictos.
