@@ -1,20 +1,18 @@
 Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la
 sugerencia de cómo gestionarlos en el futuro
+# Optimización del servidor.
 * Thread dentro de un while
-A pesar de sonar un tanto irónico, surgió un error gracias a esto, se puso un  hilo dentro de un ciclo y gracias a ello al generar un random lo generaba varias veces cuando su finalidad era generarlo una vez por ejecución, esto evidentemente se solucionó tras unos cuandos tropiezos detectar el error y sacar el hilo del ciclo.
+A pesar de sonar un tanto irónico, surgió un error gracias a esto, se puso un  hilo dentro de un ciclo y gracias a ello al generar un random lo generaba varias veces cuando su finalidad era generarlo una vez por ejecución, esto evidentemente se solucionó tras unos cuantos tropiezos detectar el error y sacar el hilo del ciclo.
 
+# Manejo de elementos dinámicos.
 * Hacer uso de prefabs cuando se requiera cualidades de un objeto en tiempo real.
 
-
-
-* Salvar los cambios realizados para evitar conflictos
+# Uso de versiones
+* Salvar los cambios realizados para evitar conflictos.
 Este error fue uno de los más constantes, sin embargo se aprendió a través de la perdida ya que se realizaban sincronizados o descargas desde github sin tener un respaldo anterior y por esta razón se perdieron horas de trabajo sin oportunidad de recuperarlas, sin embargo este problema se ocasiona por falta de observación y se soluciona manteniendo un cuidado de los archivos suficientemente atento.
  
 * Evitar utilizar merge(github) para sincronizar los datos
-Antes de descubrir la opción de UnityCollaborator se intentó realizar el trabajo a partir de diferentes branch en guthub y luego realizar el merge correspondiente para unir el trabajo, sin embargo todo el trabajo realizado se cayó al realizar el merge y se debió descartar esa idea, para solucionarlo se investigaron formas de trabajar y así se descubrió la herramienta de UnityCollaborator
+Antes de descubrir la opción de UnityCollaborator se intentó realizar el trabajo a partir de diferentes branch en guthub y luego realizar el merge correspondiente para unir el trabajo, sin embargo todo el trabajo realizado se cayó al realizar el merge y se debió descartar esa idea, para solucionarlo se investigaron formas de trabajar y así se descubrió la herramienta de UnityCollaborator que solucionó conflictos de choques de archivos y agilizó el trabajo del equipo.
 
-* Unity collaborator
-Esta es más que todo una recomendación ya que solucionó conflictos de choques de archivos y agilizó el trabajo del equipo.
-
-* profundizar el uso correcto de Unity
-Surgieron errores con el uso de unity ya que al realizar investigaciones en internet las actualizaciones no eran las mas recientes y surgían choques de algunos comandos y había que realiza una investigación más exhaustiva sobre como solucionar los conflictos a partir de la actualización correspondiente a la utilizada para dicho trabajo. 
+# Investigación sobre las herramientas utilizadas
+Surgieron errores con el uso de Unity ya que al realizar investigaciones en internet las actualizaciones no eran las mas recientes y surgían choques de algunos comandos y había que realiza una investigación más exhaustiva sobre como solucionar los conflictos a partir de la actualización correspondiente a la utilizada para dicho trabajo. 
